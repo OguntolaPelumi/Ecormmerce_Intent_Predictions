@@ -1,0 +1,648 @@
+{
+    "model_type": "Gradient Boosting Classifier (GridSearchCV Tuned)",
+    "business_assumptions": {
+        "profit_per_conversion_usd": 50.0,
+        "cost_per_discount_offer_usd": 10.0
+    },
+    "optimal_threshold": 0.16,
+    "projected_net_margin_usd": 10040.0,
+    "threshold_comparison_summary": [
+        {
+            "Threshold": 0.05,
+            "True_Positives": 362,
+            "False_Positives": 624,
+            "Offers_Sent": 986,
+            "Net_Margin": 8240.0
+        },
+        {
+            "Threshold": 0.06,
+            "True_Positives": 355,
+            "False_Positives": 545,
+            "Offers_Sent": 900,
+            "Net_Margin": 8750.0
+        },
+        {
+            "Threshold": 0.07,
+            "True_Positives": 345,
+            "False_Positives": 465,
+            "Offers_Sent": 810,
+            "Net_Margin": 9150.0
+        },
+        {
+            "Threshold": 0.08,
+            "True_Positives": 342,
+            "False_Positives": 427,
+            "Offers_Sent": 769,
+            "Net_Margin": 9410.0
+        },
+        {
+            "Threshold": 0.09,
+            "True_Positives": 337,
+            "False_Positives": 396,
+            "Offers_Sent": 733,
+            "Net_Margin": 9520.0
+        },
+        {
+            "Threshold": 0.1,
+            "True_Positives": 335,
+            "False_Positives": 370,
+            "Offers_Sent": 705,
+            "Net_Margin": 9700.0
+        },
+        {
+            "Threshold": 0.11,
+            "True_Positives": 331,
+            "False_Positives": 341,
+            "Offers_Sent": 672,
+            "Net_Margin": 9830.0
+        },
+        {
+            "Threshold": 0.12,
+            "True_Positives": 330,
+            "False_Positives": 322,
+            "Offers_Sent": 652,
+            "Net_Margin": 9980.0
+        },
+        {
+            "Threshold": 0.13,
+            "True_Positives": 327,
+            "False_Positives": 309,
+            "Offers_Sent": 636,
+            "Net_Margin": 9990.0
+        },
+        {
+            "Threshold": 0.14,
+            "True_Positives": 322,
+            "False_Positives": 305,
+            "Offers_Sent": 627,
+            "Net_Margin": 9830.0
+        },
+        {
+            "Threshold": 0.15,
+            "True_Positives": 322,
+            "False_Positives": 287,
+            "Offers_Sent": 609,
+            "Net_Margin": 10010.0
+        },
+        {
+            "Threshold": 0.16,
+            "True_Positives": 320,
+            "False_Positives": 276,
+            "Offers_Sent": 596,
+            "Net_Margin": 10040.0
+        },
+        {
+            "Threshold": 0.17,
+            "True_Positives": 315,
+            "False_Positives": 269,
+            "Offers_Sent": 584,
+            "Net_Margin": 9910.0
+        },
+        {
+            "Threshold": 0.18,
+            "True_Positives": 306,
+            "False_Positives": 261,
+            "Offers_Sent": 567,
+            "Net_Margin": 9630.0
+        },
+        {
+            "Threshold": 0.19,
+            "True_Positives": 301,
+            "False_Positives": 253,
+            "Offers_Sent": 554,
+            "Net_Margin": 9510.0
+        },
+        {
+            "Threshold": 0.2,
+            "True_Positives": 300,
+            "False_Positives": 244,
+            "Offers_Sent": 544,
+            "Net_Margin": 9560.0
+        },
+        {
+            "Threshold": 0.21,
+            "True_Positives": 299,
+            "False_Positives": 232,
+            "Offers_Sent": 531,
+            "Net_Margin": 9640.0
+        },
+        {
+            "Threshold": 0.22,
+            "True_Positives": 297,
+            "False_Positives": 226,
+            "Offers_Sent": 523,
+            "Net_Margin": 9620.0
+        },
+        {
+            "Threshold": 0.23,
+            "True_Positives": 293,
+            "False_Positives": 222,
+            "Offers_Sent": 515,
+            "Net_Margin": 9500.0
+        },
+        {
+            "Threshold": 0.24,
+            "True_Positives": 284,
+            "False_Positives": 215,
+            "Offers_Sent": 499,
+            "Net_Margin": 9210.0
+        },
+        {
+            "Threshold": 0.25,
+            "True_Positives": 283,
+            "False_Positives": 203,
+            "Offers_Sent": 486,
+            "Net_Margin": 9290.0
+        },
+        {
+            "Threshold": 0.26,
+            "True_Positives": 282,
+            "False_Positives": 193,
+            "Offers_Sent": 475,
+            "Net_Margin": 9350.0
+        },
+        {
+            "Threshold": 0.27,
+            "True_Positives": 279,
+            "False_Positives": 187,
+            "Offers_Sent": 466,
+            "Net_Margin": 9290.0
+        },
+        {
+            "Threshold": 0.28,
+            "True_Positives": 278,
+            "False_Positives": 178,
+            "Offers_Sent": 456,
+            "Net_Margin": 9340.0
+        },
+        {
+            "Threshold": 0.29,
+            "True_Positives": 277,
+            "False_Positives": 173,
+            "Offers_Sent": 450,
+            "Net_Margin": 9350.0
+        },
+        {
+            "Threshold": 0.3,
+            "True_Positives": 273,
+            "False_Positives": 167,
+            "Offers_Sent": 440,
+            "Net_Margin": 9250.0
+        },
+        {
+            "Threshold": 0.31,
+            "True_Positives": 272,
+            "False_Positives": 161,
+            "Offers_Sent": 433,
+            "Net_Margin": 9270.0
+        },
+        {
+            "Threshold": 0.32,
+            "True_Positives": 271,
+            "False_Positives": 155,
+            "Offers_Sent": 426,
+            "Net_Margin": 9290.0
+        },
+        {
+            "Threshold": 0.33,
+            "True_Positives": 271,
+            "False_Positives": 150,
+            "Offers_Sent": 421,
+            "Net_Margin": 9340.0
+        },
+        {
+            "Threshold": 0.34,
+            "True_Positives": 269,
+            "False_Positives": 144,
+            "Offers_Sent": 413,
+            "Net_Margin": 9320.0
+        },
+        {
+            "Threshold": 0.35,
+            "True_Positives": 267,
+            "False_Positives": 140,
+            "Offers_Sent": 407,
+            "Net_Margin": 9280.0
+        },
+        {
+            "Threshold": 0.36,
+            "True_Positives": 264,
+            "False_Positives": 139,
+            "Offers_Sent": 403,
+            "Net_Margin": 9170.0
+        },
+        {
+            "Threshold": 0.37,
+            "True_Positives": 262,
+            "False_Positives": 136,
+            "Offers_Sent": 398,
+            "Net_Margin": 9120.0
+        },
+        {
+            "Threshold": 0.38,
+            "True_Positives": 258,
+            "False_Positives": 132,
+            "Offers_Sent": 390,
+            "Net_Margin": 9000.0
+        },
+        {
+            "Threshold": 0.39,
+            "True_Positives": 256,
+            "False_Positives": 127,
+            "Offers_Sent": 383,
+            "Net_Margin": 8970.0
+        },
+        {
+            "Threshold": 0.4,
+            "True_Positives": 253,
+            "False_Positives": 124,
+            "Offers_Sent": 377,
+            "Net_Margin": 8880.0
+        },
+        {
+            "Threshold": 0.41,
+            "True_Positives": 251,
+            "False_Positives": 121,
+            "Offers_Sent": 372,
+            "Net_Margin": 8830.0
+        },
+        {
+            "Threshold": 0.42,
+            "True_Positives": 250,
+            "False_Positives": 117,
+            "Offers_Sent": 367,
+            "Net_Margin": 8830.0
+        },
+        {
+            "Threshold": 0.43,
+            "True_Positives": 249,
+            "False_Positives": 112,
+            "Offers_Sent": 361,
+            "Net_Margin": 8840.0
+        },
+        {
+            "Threshold": 0.44,
+            "True_Positives": 246,
+            "False_Positives": 105,
+            "Offers_Sent": 351,
+            "Net_Margin": 8790.0
+        },
+        {
+            "Threshold": 0.45,
+            "True_Positives": 244,
+            "False_Positives": 103,
+            "Offers_Sent": 347,
+            "Net_Margin": 8730.0
+        },
+        {
+            "Threshold": 0.46,
+            "True_Positives": 241,
+            "False_Positives": 98,
+            "Offers_Sent": 339,
+            "Net_Margin": 8660.0
+        },
+        {
+            "Threshold": 0.47,
+            "True_Positives": 237,
+            "False_Positives": 93,
+            "Offers_Sent": 330,
+            "Net_Margin": 8550.0
+        },
+        {
+            "Threshold": 0.48,
+            "True_Positives": 235,
+            "False_Positives": 90,
+            "Offers_Sent": 325,
+            "Net_Margin": 8500.0
+        },
+        {
+            "Threshold": 0.49,
+            "True_Positives": 230,
+            "False_Positives": 87,
+            "Offers_Sent": 317,
+            "Net_Margin": 8330.0
+        },
+        {
+            "Threshold": 0.5,
+            "True_Positives": 227,
+            "False_Positives": 86,
+            "Offers_Sent": 313,
+            "Net_Margin": 8220.0
+        },
+        {
+            "Threshold": 0.51,
+            "True_Positives": 226,
+            "False_Positives": 80,
+            "Offers_Sent": 306,
+            "Net_Margin": 8240.0
+        },
+        {
+            "Threshold": 0.52,
+            "True_Positives": 221,
+            "False_Positives": 77,
+            "Offers_Sent": 298,
+            "Net_Margin": 8070.0
+        },
+        {
+            "Threshold": 0.53,
+            "True_Positives": 220,
+            "False_Positives": 77,
+            "Offers_Sent": 297,
+            "Net_Margin": 8030.0
+        },
+        {
+            "Threshold": 0.54,
+            "True_Positives": 217,
+            "False_Positives": 75,
+            "Offers_Sent": 292,
+            "Net_Margin": 7930.0
+        },
+        {
+            "Threshold": 0.55,
+            "True_Positives": 212,
+            "False_Positives": 72,
+            "Offers_Sent": 284,
+            "Net_Margin": 7760.0
+        },
+        {
+            "Threshold": 0.56,
+            "True_Positives": 210,
+            "False_Positives": 67,
+            "Offers_Sent": 277,
+            "Net_Margin": 7730.0
+        },
+        {
+            "Threshold": 0.57,
+            "True_Positives": 203,
+            "False_Positives": 64,
+            "Offers_Sent": 267,
+            "Net_Margin": 7480.0
+        },
+        {
+            "Threshold": 0.58,
+            "True_Positives": 197,
+            "False_Positives": 62,
+            "Offers_Sent": 259,
+            "Net_Margin": 7260.0
+        },
+        {
+            "Threshold": 0.59,
+            "True_Positives": 194,
+            "False_Positives": 59,
+            "Offers_Sent": 253,
+            "Net_Margin": 7170.0
+        },
+        {
+            "Threshold": 0.6,
+            "True_Positives": 193,
+            "False_Positives": 57,
+            "Offers_Sent": 250,
+            "Net_Margin": 7150.0
+        },
+        {
+            "Threshold": 0.61,
+            "True_Positives": 188,
+            "False_Positives": 55,
+            "Offers_Sent": 243,
+            "Net_Margin": 6970.0
+        },
+        {
+            "Threshold": 0.62,
+            "True_Positives": 181,
+            "False_Positives": 52,
+            "Offers_Sent": 233,
+            "Net_Margin": 6720.0
+        },
+        {
+            "Threshold": 0.63,
+            "True_Positives": 179,
+            "False_Positives": 49,
+            "Offers_Sent": 228,
+            "Net_Margin": 6670.0
+        },
+        {
+            "Threshold": 0.64,
+            "True_Positives": 174,
+            "False_Positives": 46,
+            "Offers_Sent": 220,
+            "Net_Margin": 6500.0
+        },
+        {
+            "Threshold": 0.65,
+            "True_Positives": 169,
+            "False_Positives": 45,
+            "Offers_Sent": 214,
+            "Net_Margin": 6310.0
+        },
+        {
+            "Threshold": 0.66,
+            "True_Positives": 168,
+            "False_Positives": 42,
+            "Offers_Sent": 210,
+            "Net_Margin": 6300.0
+        },
+        {
+            "Threshold": 0.67,
+            "True_Positives": 163,
+            "False_Positives": 39,
+            "Offers_Sent": 202,
+            "Net_Margin": 6130.0
+        },
+        {
+            "Threshold": 0.68,
+            "True_Positives": 155,
+            "False_Positives": 36,
+            "Offers_Sent": 191,
+            "Net_Margin": 5840.0
+        },
+        {
+            "Threshold": 0.69,
+            "True_Positives": 148,
+            "False_Positives": 33,
+            "Offers_Sent": 181,
+            "Net_Margin": 5590.0
+        },
+        {
+            "Threshold": 0.7,
+            "True_Positives": 143,
+            "False_Positives": 31,
+            "Offers_Sent": 174,
+            "Net_Margin": 5410.0
+        },
+        {
+            "Threshold": 0.71,
+            "True_Positives": 138,
+            "False_Positives": 25,
+            "Offers_Sent": 163,
+            "Net_Margin": 5270.0
+        },
+        {
+            "Threshold": 0.72,
+            "True_Positives": 136,
+            "False_Positives": 24,
+            "Offers_Sent": 160,
+            "Net_Margin": 5200.0
+        },
+        {
+            "Threshold": 0.73,
+            "True_Positives": 132,
+            "False_Positives": 23,
+            "Offers_Sent": 155,
+            "Net_Margin": 5050.0
+        },
+        {
+            "Threshold": 0.74,
+            "True_Positives": 127,
+            "False_Positives": 20,
+            "Offers_Sent": 147,
+            "Net_Margin": 4880.0
+        },
+        {
+            "Threshold": 0.75,
+            "True_Positives": 125,
+            "False_Positives": 18,
+            "Offers_Sent": 143,
+            "Net_Margin": 4820.0
+        },
+        {
+            "Threshold": 0.76,
+            "True_Positives": 117,
+            "False_Positives": 13,
+            "Offers_Sent": 130,
+            "Net_Margin": 4550.0
+        },
+        {
+            "Threshold": 0.77,
+            "True_Positives": 112,
+            "False_Positives": 12,
+            "Offers_Sent": 124,
+            "Net_Margin": 4360.0
+        },
+        {
+            "Threshold": 0.78,
+            "True_Positives": 106,
+            "False_Positives": 11,
+            "Offers_Sent": 117,
+            "Net_Margin": 4130.0
+        },
+        {
+            "Threshold": 0.79,
+            "True_Positives": 104,
+            "False_Positives": 9,
+            "Offers_Sent": 113,
+            "Net_Margin": 4070.0
+        },
+        {
+            "Threshold": 0.8,
+            "True_Positives": 98,
+            "False_Positives": 8,
+            "Offers_Sent": 106,
+            "Net_Margin": 3840.0
+        },
+        {
+            "Threshold": 0.81,
+            "True_Positives": 95,
+            "False_Positives": 8,
+            "Offers_Sent": 103,
+            "Net_Margin": 3720.0
+        },
+        {
+            "Threshold": 0.82,
+            "True_Positives": 88,
+            "False_Positives": 6,
+            "Offers_Sent": 94,
+            "Net_Margin": 3460.0
+        },
+        {
+            "Threshold": 0.83,
+            "True_Positives": 84,
+            "False_Positives": 5,
+            "Offers_Sent": 89,
+            "Net_Margin": 3310.0
+        },
+        {
+            "Threshold": 0.84,
+            "True_Positives": 78,
+            "False_Positives": 5,
+            "Offers_Sent": 83,
+            "Net_Margin": 3070.0
+        },
+        {
+            "Threshold": 0.85,
+            "True_Positives": 75,
+            "False_Positives": 5,
+            "Offers_Sent": 80,
+            "Net_Margin": 2950.0
+        },
+        {
+            "Threshold": 0.86,
+            "True_Positives": 64,
+            "False_Positives": 5,
+            "Offers_Sent": 69,
+            "Net_Margin": 2510.0
+        },
+        {
+            "Threshold": 0.87,
+            "True_Positives": 61,
+            "False_Positives": 4,
+            "Offers_Sent": 65,
+            "Net_Margin": 2400.0
+        },
+        {
+            "Threshold": 0.88,
+            "True_Positives": 52,
+            "False_Positives": 2,
+            "Offers_Sent": 54,
+            "Net_Margin": 2060.0
+        },
+        {
+            "Threshold": 0.89,
+            "True_Positives": 49,
+            "False_Positives": 2,
+            "Offers_Sent": 51,
+            "Net_Margin": 1940.0
+        },
+        {
+            "Threshold": 0.9,
+            "True_Positives": 41,
+            "False_Positives": 2,
+            "Offers_Sent": 43,
+            "Net_Margin": 1620.0
+        },
+        {
+            "Threshold": 0.91,
+            "True_Positives": 31,
+            "False_Positives": 1,
+            "Offers_Sent": 32,
+            "Net_Margin": 1230.0
+        },
+        {
+            "Threshold": 0.92,
+            "True_Positives": 29,
+            "False_Positives": 1,
+            "Offers_Sent": 30,
+            "Net_Margin": 1150.0
+        },
+        {
+            "Threshold": 0.93,
+            "True_Positives": 21,
+            "False_Positives": 0,
+            "Offers_Sent": 21,
+            "Net_Margin": 840.0
+        },
+        {
+            "Threshold": 0.94,
+            "True_Positives": 13,
+            "False_Positives": 0,
+            "Offers_Sent": 13,
+            "Net_Margin": 520.0
+        },
+        {
+            "Threshold": 0.95,
+            "True_Positives": 8,
+            "False_Positives": 0,
+            "Offers_Sent": 8,
+            "Net_Margin": 320.0
+        }
+    ]
+}
